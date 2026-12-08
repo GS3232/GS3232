@@ -1,8 +1,7 @@
 # 👋 ¡Hola! Soy Natalia Díaz
 
-### 💻 Administración | Data Analytics | Desarrollo de Software
-
-🇦🇷 Argentina · Mamá · Aprendiz constante · Apasionada por la tecnología.
+💻 **Administración | Data Analytics | Desarrollo de Software**
+🇦🇷 Argentina · Mamá · Aprendiz constante · Apasionada por la tecnología
 
 ---
 
@@ -16,54 +15,42 @@ Hoy estoy construyendo ese camino, combinando mi experiencia profesional con nue
 
 Soy mamá, argentina y una convencida de que nunca es tarde para aprender, reinventarse y crear nuevas oportunidades. No busco quedarme con lo que ya sé: quiero seguir explorando, desarrollar soluciones y transformar cada aprendizaje en un proyecto concreto.
 
+---
+
 ## 🧠 Tecnologías y herramientas
 
-**Análisis de datos & Business Intelligence**
-- Excel avanzado
-- Power BI
-- DAX (introducción)
-- Dashboards e indicadores KPI
-- SQL
+**Programación y desarrollo**
+Java (POO) · Python · JavaScript · HTML5 · CSS3 · PHP · SQLite
 
-**Programación & Desarrollo**
-- Python
-- Java
-- JavaScript
-- HTML5
-- CSS3
-- PHP
-- SQLite
+**Análisis de datos y Business Intelligence**
+SQL · Excel avanzado · Power BI · DAX (introducción) · Dashboards e indicadores KPI
 
-**Gestión & Productividad**
-- Google Sheets
-- Gestión administrativa
-- RRHH
-- Organización y análisis de información
+**Gestión y productividad**
+Google Sheets · Gestión administrativa · RRHH · Organización y análisis de información
+
+---
 
 ## 🚀 Mis proyectos
 
-Me gusta aprender construyendo. Estos son algunos de los proyectos en los que estoy trabajando:
+Me gusta aprender construyendo. Estos son algunos de mis proyectos:
 
-### 📦 StockFlow
-**Gestión inteligente de inventario**
+### 🚗 [Concesionaria](https://github.com/GS3232/Concesionaria)
+Aplicación Java para gestionar automóviles y motocicletas.
+**Tecnologías:** Java · POO · Collections · Stream API
 
-Aplicación desarrollada con Python y SQLite para administrar información de inventario y trabajar con bases de datos.
+### 🏦 [Sistema de Gestión Bancaria](https://github.com/GS3232/sistema-gestion-bancaria)
+Sistema bancario que aplica conceptos de programación orientada a objetos.
+**Tecnologías:** Java · POO
 
-[Ver repositorio →](https://github.com/GS3232/stockflow)
+### 📦 [StockFlow](https://github.com/GS3232/Stockflow)
+Sistema de gestión de inventario para administrar información y trabajar con bases de datos.
+**Tecnologías:** Python · SQLite
 
-### 🏦 Sistema de Gestión Bancaria
-**Programación orientada a objetos con Java**
+### 🌐 [Transportes Web](https://github.com/GS3232/Transportes-web)
+Sitio web institucional con navegación entre secciones y formulario de contacto.
+**Tecnologías:** HTML · CSS · JavaScript · PHP
 
-Proyecto enfocado en el desarrollo de un sistema bancario, aplicando conceptos de programación orientada a objetos.
-
-[Ver repositorio →](https://github.com/GS3232/sistema-gestion-bancaria)
-
-### 🌐 Transportes Web
-**Diseño y desarrollo web**
-
-Sitio web institucional desarrollado con HTML, CSS, JavaScript y PHP, con navegación entre secciones y formulario de contacto.
-
-[Ver repositorio →](https://github.com/GS3232/transportes-web)
+---
 
 ## 🎯 Actualmente
 
@@ -72,18 +59,19 @@ Sitio web institucional desarrollado con HTML, CSS, JavaScript y PHP, con navega
 - Aprendiendo a transformar datos en información útil.
 - Construyendo mi perfil profesional dentro del ecosistema IT.
 
+---
+
 ## 🤝 ¿Conectamos?
 
-Estoy abierta a nuevas oportunidades laborales, proyectos colaborativos, desafíos tecnológicos y espacios donde pueda aportar mi experiencia mientras continúo creciendo.
+Estoy abierta a nuevas oportunidades laborales, proyectos colaborativos y desafíos tecnológicos, y a espacios donde pueda aportar mi experiencia mientras sigo creciendo.
 
 📩 **Email:** natalidiaz589@gmail.com
-
 💻 **GitHub:** [GS3232](https://github.com/GS3232)
 
 ---
 
-### ✨ Mi filosofía
+## ✨ Mi filosofía
 
 *No importa cuándo comenzás, importa todo lo que estás dispuesta a construir a partir de ese momento.*
 
-**Seguimos aprendiendo. Seguimos creando. Seguimos creciendo.** 💚
+Seguimos aprendiendo. Seguimos creando. Seguimos creciendo. 💚
