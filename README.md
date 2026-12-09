@@ -65,7 +65,7 @@ Sitio web institucional con navegación entre secciones y formulario de contacto
 
 Estoy abierta a nuevas oportunidades laborales, proyectos colaborativos y desafíos tecnológicos, y a espacios donde pueda aportar mi experiencia mientras sigo creciendo.
 
-📩 **Email:** natalidiaz589@gmail.com
+📩 **Email:** nataliadiaz589@gmail.com
 💻 **GitHub:** [GS3232](https://github.com/GS3232)
 
 ---
